@@ -1,0 +1,55 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Node.js
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+**/dist/
+build/
+**/build/
+
+# Python
+.venv/
+venv/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# AI models and vector databases
+models/
+weights/
+chroma_db/
+vectorstore/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Uploaded images and private datasets
+uploads/
+user-uploads/
+private_data/
+datasets/private/
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
